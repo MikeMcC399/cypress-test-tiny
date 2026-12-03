@@ -1,6 +1,4 @@
-/// <reference types="cypress" />
-describe('page', () => {
-  it('works', () => {
-    cy.visit('https://example.cypress.io')
-  })
+it('loads the page', () => {
+  cy.visit('/')
+  // cy.contains('This is a page').should('be.visible')
 })
