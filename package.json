@@ -26,9 +26,9 @@
     "url": "git+https://github.com/cypress-io/cypress-test-tiny.git"
   },
   "devDependencies": {
-    "cypress": "^16.5.0",
+    "cypress": "^16.6.0",
     "npm-run-all2": "9.1.0",
-    "playwright-webkit": "^1.65.2",
+    "playwright-webkit": "^1.66.0",
     "serve": "^14.2.8",
     "start-server-and-test": "^3.0.13"
   },
