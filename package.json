@@ -20,7 +20,7 @@
     "url": "https://github.com/cypress-io/cypress-test-tiny.git"
   },
   "dependencies": {
-    "cypress": "^16.6.0"
+    "cypress": "^16.7.0"
   },
   "allowScripts": {
     "cypress": true
